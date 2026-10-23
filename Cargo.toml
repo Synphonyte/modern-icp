@@ -8,7 +8,7 @@ license = "MIT"
 name = "modern-icp"
 readme = "README.md"
 repository = "https://github.com/Synphonyte/modern-icp"
-version = "0.13.0"
+version = "0.13.0-rerun040"
 
 [dependencies]
 cfg-if = "1"
