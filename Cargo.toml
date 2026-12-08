@@ -8,7 +8,7 @@ license = "MIT"
 name = "modern-icp"
 readme = "README.md"
 repository = "https://github.com/Synphonyte/modern-icp"
-version = "0.13.0-rerun040"
+version = "0.13.0-rerun043"
 
 [dependencies]
 cfg-if = "1"
@@ -17,7 +17,7 @@ lazy_static = { version = "1.5", optional = true }
 modelz = { version = "0.1.5", optional = true }
 nalgebra = "0.35"
 num-traits = "0.2.19"
-rerun = { version = "0.40", optional = true }
+rerun = { version = "0.43", optional = true }
 serde = { version = "1", features = ["derive"], optional = true }
 statistical = "1"
 tracing = "0.1"
